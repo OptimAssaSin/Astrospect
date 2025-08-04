@@ -1,4 +1,4 @@
-# Photo_Z_Estimation
+# Astrospect
 
 # Photometric Redshift Estimation from Multi-Band Galaxy Images using CNNs
 
